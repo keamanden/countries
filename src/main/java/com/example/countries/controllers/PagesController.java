@@ -6,7 +6,7 @@ import org.springframework.web.bind.annotation.GetMapping;
 
 @Controller
 
-public class Pages {
+public class PagesController {
 
     @GetMapping("/welcome")
     public String welcome() {
